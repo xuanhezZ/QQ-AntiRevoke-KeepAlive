@@ -1,6 +1,8 @@
-# 防撤回保活
+# QQ 防撤回保活（QQ Anti-Revoke KeepAlive）
 
-> 针对 NT 架构导致防撤回失效而诞生。
+> 针对 QQ NT 架构导致防撤回失效而诞生。Xposed / LSPosed 模块，精准 Activity 保活，解决 QQ 后台防撤回失效问题。
+
+关键词：QQ 防撤回、QQ 保活、NT 架构防撤回失效、Xposed 防撤回、LSPosed 模块、Activity 保活、后台消息撤回拦截。
 
 一个极小的 Xposed/LSPosed 模块：**只让目标应用唯一那个承载聊天界面的 Activity 不进 stopping，界面不重建、不查库，被撤回的消息就继续留在屏幕上。**
 
