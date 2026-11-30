@@ -1,5 +1,11 @@
 # QQ 防撤回保活（QQ Anti-Revoke KeepAlive）
 
+> [!NOTE]
+> **AI 辅助声明｜AI-Assisted Project**
+> 本项目由开发者借助人工智能工具完成研究与实现。人工智能参与了代码编写、逆向分析与文档整理；所有技术结论均经开发者独立审阅、复核与实机验证。项目按 GPL-3.0 协议开源，欢迎审查与指正。
+
+**仓库地址**：https://github.com/XuanhezZ/QQ-AntiRevoke-KeepAlive
+
 > 针对 QQ NT 架构导致防撤回失效而诞生。Xposed / LSPosed 模块，精准 Activity 保活，解决 QQ 后台防撤回失效问题。
 
 关键词：QQ 防撤回、QQ 保活、NT 架构防撤回失效、Xposed 防撤回、LSPosed 模块、Activity 保活、后台消息撤回拦截。
@@ -57,6 +63,14 @@ AGP 8.6.1 / Kotlin 2.0.21 / Gradle 8.9 / Xposed API 82 / compileSdk 35。
 - 只拦 stopping，拦不了用户主动退出
 - 跨 Android 大版本需重核 `ActivityRecord` 签名与字段
 
-## 许可
+## 作者
 
-GPL-3.0，见 [LICENSE](LICENSE)。方案受开源模块 Phoenix（h3110w0r1d-y，GPL-3.0）启发——正是读其源码才定位到 `addToStopping`。本项目由开发者独立实现，与目标应用及其厂商无关，仅供个人学习研究。
+**XuanhezZ** — https://github.com/XuanhezZ
+
+## 许可与致谢
+
+GPL-3.0 © 2026 XuanhezZ，详见 [LICENSE](LICENSE)。
+
+方案受开源模块 Phoenix（h3110w0r1d-y，GPL-3.0）启发——正是读其源码才定位到 `addToStopping` 这个关键 hook 点。本项目由 XuanhezZ 独立实现，与目标应用及其厂商无关，仅供个人学习研究。
+
+**项目主页**：https://github.com/XuanhezZ/QQ-AntiRevoke-KeepAlive

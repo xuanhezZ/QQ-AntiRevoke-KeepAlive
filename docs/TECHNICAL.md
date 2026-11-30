@@ -1,7 +1,10 @@
 # 技术档案：防撤回为何在后台失效
 
+> [!NOTE]
+> **AI 辅助声明**：本文由开发者借助人工智能工具整理，全部技术结论均经人工复核与实机验证。
+
 > 一次完整排障的记录：从现象出发，逐一证伪，定位根因，给出最小干预方案。
-> 结论均可由公开源码、反编译结果与运行时日志复核。全文以"开发者"指代研究者。
+> 结论均可由公开源码、反编译结果与运行时日志复核。全文署名 XuanhezZ。
 
 ## 1. 判据
 
@@ -54,7 +57,7 @@
 
 ## 5. 决定性发现：单 Activity 架构
 
-开发者打开聊天界面后，用 `dumpsys activity activities` + `dumpsys window` + 截图交叉验证：整个应用**只有一个 Activity**——`com.tencent.mobileqq/.activity.SplashActivity`。聊天界面是它内部的 Fragment/View 切换。
+XuanhezZ 打开聊天界面后，用 `dumpsys activity activities` + `dumpsys window` + 截图交叉验证：整个应用**只有一个 Activity**——`com.tencent.mobileqq/.activity.SplashActivity`。聊天界面是它内部的 Fragment/View 切换。
 
 所谓"AIO 销毁"实质是壳内部视图被换掉，不是 Activity 销毁。
 
@@ -132,4 +135,4 @@ XposedBridge.hookAllMethods(ar, "addToStopping", object : XC_MethodHook() {
 
 ---
 
-*开发者整理，仅供学习研究。*
+*XuanhezZ 整理，仅供学习研究。项目主页：https://github.com/XuanhezZ/QQ-AntiRevoke-KeepAlive*
