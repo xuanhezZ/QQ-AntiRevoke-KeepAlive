@@ -75,6 +75,4 @@ GPL-3.0 © 2026 XuanhezZ，详见 [LICENSE](LICENSE)。
 
 方案受不死鸟（Phoenix，h3110w0r1d-y，GPL-3.0）启发——正是读其源码才定位到 `addToStopping` 这个关键 hook 点：https://github.com/Xposed-Modules-Repo/com.h3110w0r1d.phoenix
 
-本项目由 XuanhezZ 独立实现，与目标应用及其厂商无关，仅供个人学习研究。
-
-**项目主页**：https://github.com/XuanhezZ/QQ-AntiRevoke-KeepAlive
+本项目由 XuanhezZ 独立实现，与目标应用及其厂商无关，仅供个人学习研究
